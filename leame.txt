@@ -1,0 +1,82 @@
+hice una carpeta y dentro hice 3 proyectos... sin git.. ahora quiero subir a mi git, que hago?
+
+Perfecto, tienes una carpeta con 3 proyectos dentro, y quieres subirlos a GitHub. Aquí te dejo pasos claros para hacerlo:
+
+Opción 1: Cada proyecto como un repositorio Git separado
+
+Si quieres que cada uno de los 3 proyectos sea un repositorio independiente, haz esto:
+
+Entra al directorio de cada proyecto (uno por uno):
+
+cd ruta/a/tu/carpeta/proyecto1
+
+
+Inicializa git:
+
+git init
+
+
+Agrega todos los archivos y haz el primer commit:
+
+git add .
+git commit -m "Primer commit"
+
+
+Crea un repositorio nuevo en GitHub para ese proyecto (desde la web).
+
+Conecta tu repo local con el remoto:
+
+git remote add origin https://github.com/tuUsuario/nombreRepo.git
+
+
+Envía los cambios:
+
+git push -u origin main
+
+
+Si tu rama principal se llama master cambia main por master.
+
+Repite esto para cada proyecto.
+
+Opción 2: Un solo repositorio Git para toda la carpeta con los 3 proyectos
+
+Si quieres un repo único que contenga los 3 proyectos como subcarpetas:
+
+Entra a la carpeta padre que contiene los 3 proyectos:
+
+cd ruta/a/tu/carpeta
+
+
+Inicializa git:
+
+git init
+
+
+Agrega todo:
+
+git add .
+
+
+Primer commit:
+
+git commit -m "Primer commit con los 3 proyectos"
+
+
+Crea un repositorio en GitHub (puede llamarse, por ejemplo, multiproyectos).
+
+Conecta tu repo local con el remoto:
+
+git remote add origin https://github.com/tuUsuario/multiproyectos.git
+
+
+Envía el commit:
+
+git push -u origin main
+
+Resumen
+
+Si quieres repos separados, inicializa git en cada proyecto y súbelos uno a uno.
+
+Si quieres un solo repo con todo, inicializa git en la carpeta padre que contiene los 3 proyectos.
+
+Si quieres, puedo ayudarte a escribir exactamente los comandos para el caso que prefieras. Solo dime cuál eliges
